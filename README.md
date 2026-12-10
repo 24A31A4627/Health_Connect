@@ -1,8 +1,5 @@
 # HealthConnect 🏥
-
-### Your Unified Digital Health Support Platform
-
-HealthConnect is a unified digital healthcare platform designed to make basic healthcare support more accessible. It combines symptom-based health risk checking, mental health self-assessment, fake health information detection, and emergency assistance in one user-friendly application.
+Live Link :Acessible. It combines symptom-based health risk checking, mental health self-assessment, fake health information detection, and emergency assistance in one user-friendly application.
 
 ## 🌟 Features
 
